@@ -34,16 +34,21 @@ Ce projet s'appuie sur la méthode par imitation pour guider l'apprenant pas à 
 ## 3. Stack technique et Architecture
 - **Framework Backend** : Laravel 12 (PHP).
 - **Architecture logicielle** : Architecture en 2 couches (Contrôleur mince -> Classe Service).
-- **Frontend & Vues** : Gabarits Blade responsives, HTML5, CSS3, JavaScript.
+- **Frontend & Vues** : Gabarits Blade responsives, HTML5, CSS3, Tailwind CSS, Preline UI et Alpine.js.
 - **Base de données** : MySQL.
+- **Tests** : PHPUnit.
 - **Modélisation** : Diagramme de contexte et cas d'utilisation avec Mermaid.
 - **Gestion de versions & Outils** : Git et GitHub CLI (`gh`).
 - **Intelligence Artificielle & Automatisation** : Agent Antigravity (Skills natifs et règles Always-On).
 - **Documentation et Présentations** : Markdown standard et Marp.
 
+## 5. Équipe
+- **Apprenant** : Marwan Bouhamid, réalisation du projet et des fonctionnalités.
+- **Formateur** : ESSARRAJ Fouad, rôle **Product Owner**.
+
 ---
 
-## 4. Organisation des dossiers
+## 6. Organisation des dossiers
 - [.agents/](./.agents/) : Configuration native de l'Agent IA (règles permanentes et skills outillés avec leurs missions).
 - [docs/](./docs/) : Documentation libre, recherches et veilles technologiques personnelles.
 - [issues/](./issues/) : Gestion et suivi des tâches et user stories du projet.
@@ -54,7 +59,7 @@ Ce projet s'appuie sur la méthode par imitation pour guider l'apprenant pas à 
 
 ---
 
-## 5. Méthodologie de développement
+## 7. Méthodologie de développement
 Le projet intègre les meilleures pratiques de l'ingénierie logicielle :
 - **Agile / Scrum** : Découpage par sprints, réunions quotidiennes et revues de sprint.
 - **Processus 2TUP** : Séparation claire entre la branche fonctionnelle et la branche technique.
@@ -63,7 +68,7 @@ Le projet intègre les meilleures pratiques de l'ingénierie logicielle :
 
 ---
 
-## 6. Démarrage rapide
+## 8. Démarrage rapide
 
 ### Prérequis
 - Git installé sur votre machine.
