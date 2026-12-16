@@ -1,82 +1,70 @@
-# Blog des Lauréats - Projet d'Imitation Niveau 3
+# Blog des Lauréats de l’EFP
 
-## 1. Description du projet
-Le Blog des Lauréats est une application web conçue pour la communauté de Solicode Tanger.
-Les lauréats peuvent rédiger, publier et administrer leurs articles professionnels.
-Les apprenants actuels de Solicode peuvent consulter et lire ces retours d'expérience. L'application est déployée et accessible en ligne sur Internet.
+Projet pédagogique de Solicode Tanger destiné à présenter les parcours professionnels et les articles des lauréats de l'établissement.
 
----
+Le **Blog des Lauréats** permet aux lauréats de partager leurs expériences professionnelles et aux apprenants actuels de consulter ces publications.
 
-## 2. Contexte et Objectifs
+## Contexte
 
-### Contexte général
 - **Établissement** : Solicode Tanger.
-- **Promotion** : Niveau 3 - Développement Web et Mobile.
-- **Formateur référent** : ESSARRAJ Fouad.
+- **Promotion** : 2026/2027 DevCave.
+- **Formateur référent** : ES-SARRAJ Fouad.
+- **Sprint actif** : Sprint 1.
 
-### Démarche pédagogique : Méthode par imitation
-Ce projet s'appuie sur la méthode par imitation pour guider l'apprenant pas à pas de A à Z :
-- **Tutoriels** : Guides complets détaillant les étapes et les résultats attendus.
-- **UA-Lab** : Laboratoires d'apprentissage guidés pour maîtriser les bases théoriques et pratiques.
-- **Lab** : Recherche autonome d'une solution technique validée par le formateur.
-- **Veille technologique** : Découverte et intégration de nouveaux outils ou composants.
-- **Tâches** : Actions pratiques d'ingénierie et d'organisation Scrum.
+## Équipe projet
 
-### Composants pédagogiques (Approche Par Compétences - APC)
-- **Domaine de compétence** : Regroupement thématique des compétences du référentiel.
-- **Unité d'apprentissage (UA)** :
-  - **UA-Tuto** : Unité basée sur des tutoriels pas-à-pas.
-  - **UA-Lab** : Unité pratique guidée par le formateur.
-  - **UA-tâche** : Unité regroupant les tâches récurrentes de gestion Scrum à chaque sprint.
+- **Marwan Bouhamid** : Scrum Master et membre de l'équipe de développement.
+- **ES-SARRAJ Fouad** : Product Owner et formateur référent.
 
----
+## Feuille d'engagement
 
-## 3. Stack technique et Architecture
-- **Framework Backend** : Laravel 12 (PHP).
-- **Architecture logicielle** : Architecture en 2 couches (Contrôleur mince -> Classe Service).
-- **Frontend & Vues** : Gabarits Blade responsives, HTML5, CSS3, Tailwind CSS, Preline UI et Alpine.js.
+- [Feuille d'engagement active : Sprint 0](./sprints/sprint-0.md)
+
+## Fonctionnalités prévues
+
+- Consulter la liste des articles publiés.
+- Consulter le détail d'un article.
+- Présenter les lauréats auteurs.
+- Permettre aux lauréats autorisés de rédiger et publier des articles.
+- Permettre aux administrateurs de gérer les utilisateurs, les articles et les catégories.
+- Afficher une page d'erreur lorsque l'article demandé n'existe pas.
+
+## Acteurs
+
+- **Lauréat** : rédige et publie ses articles professionnels.
+- **Apprenant** : consulte les articles et découvre les parcours des lauréats.
+- **Formateur** : accompagne les apprenants et peut consulter ou contrôler les contenus.
+- **Recruteur** : consulte les profils et les articles afin d'évaluer les parcours professionnels.
+- **Administrateur** : gère les utilisateurs, les articles et les catégories.
+
+## Stack technique prévue
+
+- **Backend** : Laravel.
 - **Base de données** : MySQL.
-- **Tests** : PHPUnit.
-- **Modélisation** : Diagramme de contexte et cas d'utilisation avec Mermaid.
-- **Gestion de versions & Outils** : Git et GitHub CLI (`gh`).
-- **Intelligence Artificielle & Automatisation** : Agent Antigravity (Skills natifs et règles Always-On).
-- **Documentation et Présentations** : Markdown standard et Marp.
+- **Frontend** : Tailwind CSS, Preline UI et Alpine.js.
+- **Architecture** : contrôleur mince délégant la logique à une classe Service.
+- **Modélisation** : Mermaid pour les diagrammes UML.
+- **Gestion de versions** : Git et GitHub CLI (`gh`).
+- **Documentation** : Markdown et Marp.
+- **Sécurité** : authentification Laravel et contrôle des autorisations.
 
-## 5. Équipe
-- **Apprenant** : Marwan Bouhamid, réalisation du projet et des fonctionnalités.
-- **Formateur** : ESSARRAJ Fouad, rôle **Product Owner**.
+## Organisation du dépôt
 
----
+- [docs/](./docs/) : documentation et recherches.
+- [flux-travail/](./flux-travail/) : organisation du processus de réalisation.
+- [issues/](./issues/) : suivi des tâches et des user stories.
+- [presentations/](./presentations/) : présentations Marp.
+- [rapport/](./rapport/) : rapport modulaire du projet.
+- [sprints/](./sprints/) : planification Scrum.
+- [tutoriels/](./tutoriels/) : tutoriels et ateliers.
 
-## 6. Organisation des dossiers
-- [.agents/](./.agents/) : Configuration native de l'Agent IA (règles permanentes et skills outillés avec leurs missions).
-- [docs/](./docs/) : Documentation libre, recherches et veilles technologiques personnelles.
-- [issues/](./issues/) : Gestion et suivi des tâches et user stories du projet.
-- [tutoriels/](./tutoriels/) : Restitution des tutoriels et ateliers pratiques organisés par domaine.
-- [presentations/](./presentations/) : Diaporamas Marp du projet et des restitutions de sprints.
-- [rapport/](./rapport/) : Rapport modulaire du projet, chapitres et script de compilation Node.js.
-- [sprints/](./sprints/) : Planification Scrum des sprints et suivi de la branche active.
+## Rapport
 
----
+Le rapport est découpé en chapitres indépendants dans [rapport/chapitres/](./rapport/chapitres/). Pour le régénérer après une modification :
 
-## 7. Méthodologie de développement
-Le projet intègre les meilleures pratiques de l'ingénierie logicielle :
-- **Agile / Scrum** : Découpage par sprints, réunions quotidiennes et revues de sprint.
-- **Processus 2TUP** : Séparation claire entre la branche fonctionnelle et la branche technique.
-- **Design Thinking** : Conception centrée sur les besoins réels des utilisateurs.
-- **Modélisation UML** : Schémas de cas d'utilisation, diagrammes de classes et de séquences.
-
----
-
-## 8. Démarrage rapide
-
-### Prérequis
-- Git installé sur votre machine.
-- GitHub CLI (`gh`) configuré et authentifié.
-
-### Cloner le projet
 ```bash
-git clone https://github.com/[votre-compte-github]/blog-des-laureats.git
-cd blog-des-laureats
-git checkout sprint1
+cd rapport
+npm run build
 ```
+
+Le fichier consolidé est enregistré dans [rapport/rapport-blog.md](./rapport/rapport-blog.md).

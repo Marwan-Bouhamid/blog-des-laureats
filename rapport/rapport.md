@@ -1,85 +1,113 @@
-# Rapport de Projet
+# Rapport de Projet : Blog des Lauréats
 
 > Document consolidé généré automatiquement.
 
-> Date de génération : 2026-11-19
+> Date de génération : 2026-11-20
 
----
+# Remerciements
+Je tiens à exprimer ma profonde et sincère gratitude envers toutes les personnes qui ont contribué, de près ou de loin, à l'aboutissement de ce projet de fin d'études. Ce travail n'aurait pu voir le jour sans leur précieux concours, leur engagement et leur bienveillance.
 
-1 : Remerciement
+En premier lieu, j'adresse mes remerciements les plus chaleureux à M. ES-SARRAJ Fouad., mon encadrante pédagogique, dont les conseils avisés, la rigueur scientifique et la disponibilité permanente ont été des guides indispensables tout au long de la conduite de ce projet. Ses orientations méthodologiques et ses retours critiques ont considérablement enrichi la qualité de ce travail.
 
----
+Je remercie également l'ensemble du corps professoral et administratif de Solicode pour la qualité de la formation dispensée, qui m'a fourni les outils conceptuels et techniques nécessaires à la réalisation de ce projet. Chaque cours, chaque atelier pratique et chaque projet académique ont contribué à forger les compétences mobilisées dans ce mémoire.
 
-Table des matières
+Ma reconnaissance va également à mes camarades de promotion pour les échanges intellectuels fructueux, l'entraide permanente et le partage de connaissances qui ont caractérisé notre cohabitation académique. Ces interactions ont nourri ma réflexion et stimulé ma créativité tout au long du processus de développement.
 
-- Remerciement
-- Introduction
-- Contexte du projet
-- Cahier des charges
-- Méthodologie de travail
-- Méthode SCRUM
-- Design thinking
-- Planification
-- Empathie
-- Définition du problème
-- Idéation
-- Diagramme de cas d’utilisation
-- Conception
-- Diagramme de classes
-- Maquettes
-- Réalisation
-- Interfaces
-- Conclusion
+Enfin, je ne saurais clore ces remerciements sans exprimer ma profonde gratitude envers ma famille, dont le soutien moral et matériel m'a permis de mener mes études dans les meilleures conditions possibles. Leur foi en mes capacités a été le moteur de ma persévérance.
 
----
+Merci à tous.
 
-2 : Introduction
+# Table des matières
 
----
+- [1 - Remerciements](#remerciements)
+- [2 - Table des matières](#table-des-matieres)
+- [3 - Introduction](#introduction)
+- [4 - Contexte du projet](#contexte-du-projet)
+- [5 - Cahier des charges](#cahier-des-charges)
+- [6 - Méthodologie de travail](#methodologie-de-travail)
+- [7 - Méthode de travail](#methode-de-travail)
+- [8 - Design thinking](#design-thinking)
+- [9 - Planification](#planification)
+- [10 - Carte d'empathie](#carte-dempathie)
+- [11 - Définition du problème](#definition-du-probleme)
+- [12 - Idéation](#ideation)
+- [13 - Diagramme de cas d'utilisation](#diagramme-de-cas-dutilisation)
+- [14 - Conception](#conception)
+- [15 - Diagramme de classes](#diagramme-de-classes)
+- [16 - Maquettes](#maquettes)
+- [17 - Réalisation](#realisation)
+- [18 - Interfaces](#interfaces)
+- [19 - Conclusion](#conclusion)
 
-3 : Contexte du projet
+# Introduction
 
----
+Le **Blog des Lauréats** est un projet pédagogique réalisé dans le cadre de la formation développeur web à Solicode Tanger. Il vise à mettre en valeur les parcours professionnels des lauréats et à partager leurs expériences avec les apprenants actuels.
 
-4 : Cahier des charges
+L'application permettra principalement de consulter les articles publiés, d'afficher le profil des auteurs et d'administrer les contenus selon les rôles attribués.
 
----
+Les principaux acteurs sont le lauréat, qui partage son expérience, l'apprenant, qui découvre les parcours professionnels, le formateur, qui accompagne et encadre les apprenants, le recruteur, qui consulte les profils pour évaluer les compétences, et l'administrateur, qui gère la plateforme.
 
-5 : Méthodologie de travail
+Le projet est conduit progressivement avec les méthodes Scrum et 2TUP : l'analyse fonctionnelle décrit les besoins des utilisateurs, tandis que l'analyse technique définit les choix d'architecture et les technologies.
 
----
+# Contexte du projet
 
-6 : Méthode SCRUM
+Solicode Tanger forme des apprenants aux métiers du développement numérique. À la fin de leur parcours, les lauréats possèdent des retours d'expérience utiles pour les promotions suivantes. Le Blog des Lauréats répond au besoin de rendre ces témoignages accessibles, structurés et durables.
+
+Les utilisateurs concernés sont les lauréats, les apprenants, les formateurs, les recruteurs et les administrateurs du blog. Le projet doit faciliter la consultation des articles, la publication de contenus professionnels, l'accompagnement pédagogique et la gestion administrative de la plateforme.
+
+# Cahier des charges
+
+## Objectifs fonctionnels
+
+- Permettre à chaque acteur d'accéder aux fonctionnalités correspondant à son rôle.
+- Consulter la liste des articles publiés.
+- Consulter le détail d'un article.
+- Présenter les lauréats auteurs, leurs parcours et leurs expériences professionnelles.
+- Permettre aux lauréats autorisés de rédiger et publier des articles.
+- Permettre aux apprenants de consulter les articles et les profils des lauréats.
+- Permettre aux formateurs de suivre les contenus destinés aux apprenants.
+- Permettre aux recruteurs de consulter les profils pour évaluer les parcours professionnels.
+- Permettre aux administrateurs de gérer les utilisateurs, les articles et les catégories.
+- Afficher une page d'erreur adaptée lorsqu'un article n'existe pas.
+
+## Contraintes techniques
+
+- Utiliser PHP, Laravel et une architecture MVC.
+- Utiliser Blade pour les vues.
+- Utiliser MySQL pour la persistance des données dans la version complète.
+- Produire une interface responsive.
+- Respecter les règles d'authentification et d'autorisation définies pour les rôles.
+- Documenter les travaux avec Markdown, Mermaid et les outils de présentation du dépôt.
+
+# Méthodologie de travail
+
+# Méthode de travail
 
 ## La méthode SCRUM
 
-La méthodologie Scrum est une méthodologie agile qui permet de gérer un projet de manière flexible et collaborative, en favorisant la livraison progressive de fonctionnalités. Elle repose sur l’itération, la priorisation des tâches et la communication régulière entre les membres de l’équipe. Dans le cadre du projet Blog des Lauréats, nous avons organisé le travail selon les principes de Scrum, ce qui nous a permis de mieux planifier, suivre et livrer les différentes fonctionnalités de manière efficace.
+La méthodologie Scrum permet de gérer le développement du Blog des Lauréats de manière flexible et progressive. Le projet est découpé en sprints, puis les fonctionnalités sont priorisées, réalisées, vérifiées et intégrées selon les résultats obtenus.
 
 ![Méthodologie Scrum](assets/scrum.png)
 
-*Figure : La méthode SCRUM*
+*Figure 3 : La méthode SCRUM*
 
 **Principe Scrum :**
 
-- **Transparence** : visibilité complète sur les tâches, les objectifs et l’avancement du projet pour toute l’équipe.
-- **Inspection** : évaluation régulière à la fin de chaque sprint afin d’identifier les erreurs, les blocages et les axes d’amélioration.
+- **Transparence** : visibilité complète sur les tâches, les objectifs et l'avancement du projet pour toute l'équipe.
+- **Inspection** : évaluation régulière à la fin de chaque sprint afin d'identifier les erreurs, les blocages et les axes d'amélioration.
 - **Adaptation** : ajustement du plan de travail en fonction des retours et des résultats obtenus lors des sprints.
 
 **Organisation du projet en sprints :**
 
-### Sprint 1 : Initialisation, cadrage et première fonctionnalité Laravel
+### Sprint 1 : initialisation et première fonctionnalité
 
-- **Statut** : actif.
-- **Objectif** : initialiser le dépôt distant avec GitHub CLI, outiller l’environnement avec un Agent IA et un catalogue de missions, cadrer le projet sous gouvernance Scrum, modéliser le contexte et les cas d’utilisation avec Mermaid, structurer le Product Backlog dans `issues/`, puis développer sous Laravel la page de consultation détaillée d’un article.
-- **Travaux réalisés** : mise en place du dépôt et des dossiers du projet, formalisation du flux de travail, planification du sprint, modélisation fonctionnelle et première implémentation de la consultation d’un article avec un gabarit Blade responsive et la gestion de l’erreur 404.
+Le Sprint 1 comprend l'initialisation du dépôt, la configuration de l'environnement, le cadrage du projet, la modélisation fonctionnelle, la gestion du backlog et l'implémentation de la consultation détaillée d'un article.
 
-Les sprints suivants seront ajoutés au fil des sessions de planification, conformément au suivi tenu dans le dossier `sprints/`.
+L'architecture retenue pour cette première fonctionnalité sépare un contrôleur Laravel mince d'une classe Service contenant la logique de récupération de l'article. Une vue Blade présente les informations et une réponse HTTP adaptée est affichée lorsque l'article n'existe pas.
 
----
+# Design thinking
 
-7 : Design thinking
-
-L’adoption de la méthode Scrum a permis d’assurer une organisation efficace du travail et une meilleure gestion du projet. Elle a contribué à améliorer la qualité des fonctionnalités développées et à garantir un déroulement structuré du projet Blog des Lauréats.
+Ainsi, l'adoption de Scrum permet d'assurer une organisation progressive du travail autour du Blog des Lauréats. La collaboration, les revues de sprint et les ajustements réguliers servent à maintenir l'application alignée avec les besoins de ses utilisateurs.
 
 ## Design thinking
 
@@ -106,275 +134,91 @@ Le processus du Design Thinking se compose de plusieurs étapes essentielles :
 - **Prototype** : elle consiste à créer une version simplifiée de la solution proposée (maquette, interface ou modèle) afin de tester rapidement les idées.
 - **Test** : cette dernière étape permet de tester le prototype auprès des utilisateurs, de recueillir leurs retours et d’améliorer la solution en fonction des résultats obtenus.
 
-Le Design Thinking est donc une méthode structurée et flexible qui permet de transformer une idée en solution concrète en mettant toujours l’utilisateur au centre du processus. Appliqué au Blog des Lauréats, il aide à concevoir une consultation d’articles simple et lisible pour les apprenants de Solicode Tanger, et une rédaction confortable pour les lauréats.
+Le Design Thinking est donc une méthode structurée et flexible qui permet de transformer une idée en solution concrète en mettant toujours l’utilisateur au centre du processus.
 
----
+# Planification
 
-8 : Planification
-
----
-
-9 : Empathie
-
+# Carte d'empathie
 ## Persona
 
----
+## Apprenant
 
-10 : Définition du problème
+- **Voit** : des articles techniques, des témoignages et les parcours des lauréats.
+- **Entend** : les conseils des formateurs et les expériences de professionnels ayant terminé la formation.
+- **Pense** : aux compétences nécessaires pour réussir sa formation et son insertion professionnelle.
+- **Ressent** : le besoin d'exemples concrets, clairs et inspirants.
 
----
+## Lauréat
 
-11 : Idéation
+- **Voit** : une plateforme permettant de présenter ses réalisations.
+- **Entend** : l'intérêt des apprenants et des recruteurs pour son parcours.
+- **Pense** : à transmettre une expérience professionnelle utile.
+- **Ressent** : le besoin d'une interface simple pour publier ses articles.
 
----
+## Formateur
 
-12 : Diagramme de cas d’utilisation
+- **Voit** : les ressources utilisées pour accompagner les apprenants.
+- **Pense** : à la qualité pédagogique et à la pertinence des contenus.
+- **Ressent** : le besoin de pouvoir orienter les apprenants vers des témoignages adaptés.
 
-Le diagramme de cas d’utilisation présente les acteurs du Blog des Lauréats et les actions qu’ils peuvent réaliser.
+## Recruteur
 
-## Acteurs
+- **Voit** : les parcours, compétences et expériences des lauréats.
+- **Pense** : à l'adéquation du profil avec ses besoins professionnels.
+- **Ressent** : le besoin d'informations fiables et faciles à consulter.
 
-- **Apprenant** : consulte et lit les articles publiés par les lauréats.
-- **Lauréat** : rédige, publie et administre ses propres articles.
-- **Administrateur** : gère les catégories et modère l’ensemble des articles.
+# Définition du problème
 
-## Diagramme
+Les expériences des lauréats ne sont pas suffisamment centralisées et faciles à consulter. Les apprenants doivent pouvoir s'inspirer de parcours réels, les formateurs doivent disposer de références professionnelles pertinentes, et les recruteurs doivent pouvoir évaluer rapidement les profils publiés.
 
-```mermaid
-flowchart LR
-    Apprenant["👤<br/><b>Apprenant</b>"]
-    Laureat["👤<br/><b>Lauréat</b>"]
-    Admin["👤<br/><b>Administrateur</b>"]
+Le Blog des Lauréats vise à résoudre ce problème en proposant une plateforme de publication et de consultation structurée autour de cinq acteurs : le lauréat, l'apprenant, le formateur, le recruteur et l'administrateur.
 
-    subgraph System ["Blog des Lauréats"]
-        direction TB
+# Idéation
 
-        subgraph Consultation ["Consultation des articles"]
-            UC_Liste(["Consulter la liste des articles"])
-            UC_Detail(["Lire le détail d'un article"])
-        end
-
-        subgraph Redaction ["Rédaction des articles"]
-            UC_Rediger(["Rédiger un article"])
-            UC_Publier(["Publier ou dépublier un article"])
-            UC_Modifier(["Modifier un article"])
-            UC_Supprimer(["Supprimer un article"])
-        end
-
-        subgraph Administration ["Administration"]
-            UC_Categories(["Gérer les catégories"])
-            UC_Moderer(["Modérer les articles"])
-        end
-    end
-
-    Apprenant --- UC_Liste
-    Apprenant --- UC_Detail
-
-    Laureat --- UC_Liste
-    Laureat --- UC_Detail
-    Laureat --- UC_Rediger
-    Laureat --- UC_Publier
-    Laureat --- UC_Modifier
-    Laureat --- UC_Supprimer
-
-    Admin --- UC_Categories
-    Admin --- UC_Moderer
-
-    UC_Detail -.->|«include»| UC_Liste
-    UC_Publier -.->|«include»| UC_Rediger
-```
-
-_Figure : Cas d’utilisation du Blog des Lauréats._
-
-## Lecture du diagramme
-
-- La consultation est ouverte aux apprenants et aux lauréats : la liste des articles mène au détail de chaque article.
-- La rédaction est réservée aux lauréats, qui ne gèrent que leurs propres articles.
-- L’administrateur intervient sur les catégories et sur la modération de l’ensemble du contenu.
-
-Le premier sprint couvre la consultation du détail d’un article tel que décrit dans `sprints/sprints.md`.
-
----
-
-13 : Conception
-
----
-
-14 : Diagramme de classes
-
-Le diagramme de classes décrit les entités principales du Blog des Lauréats : le lauréat qui rédige les articles, l’article publié et la catégorie qui le classe.
-
-```mermaid
-classDiagram
-    direction TB
-
-    class Laureat {
-        -int id
-        -string nom
-        -string email
-        -string motDePasse
-        -string role
-        -string bio
-        -datetime createdAt
-        +getNomComplet() string
-        +getArticles() List~Article~
-    }
-
-    class Article {
-        -int id
-        -string titre
-        -string slug
-        -text contenu
-        -string statut
-        -int auteurId
-        -int categorieId
-        -datetime publieLe
-        +getAuteur() Laureat
-        +getCategorie() Categorie
-        +publier() void
-        +depublier() void
-    }
-
-    class Categorie {
-        -int id
-        -string nom
-        -string slug
-        +getArticles() List~Article~
-    }
-
-    Laureat "1" --> "0..*" Article : rédige
-    Categorie "1" --> "0..*" Article : classe
-```
-
-## Description des classes
-
-- **Lauréat** : compte de l’auteur, identifié par son nom, son adresse électronique et son rôle. Un lauréat peut rédiger plusieurs articles.
-- **Article** : contenu rédigé par un lauréat. Il possède un titre, un identifiant lisible (`slug`), un contenu, un statut (brouillon ou publié), une date de publication, ainsi qu’un auteur et une catégorie.
-- **Catégorie** : classement thématique des articles (par exemple : développement web, mobile, insertion professionnelle).
-
-## Relations
-
-- Un **lauréat** rédige de zéro à plusieurs **articles** ; chaque article possède exactement un auteur.
-- Une **catégorie** classe de zéro à plusieurs **articles** ; chaque article appartient à une catégorie.
-
-Ces classes correspondent aux modèles Eloquent manipulés par les classes Service de l’application, la consultation d’un article publié étant la fonctionnalité livrée lors du premier sprint.
-
----
-
-15 : Maquettes
-
----
-
-16 : Réalisation
-
-## Stack technologique
-
-Les technologies et outils suivants ont été sélectionnés pour garantir la performance, la maintenabilité et la rapidité de la plateforme de publication des lauréats de Solicode Tanger.
-
-### Technologies backend
-
-- **PHP et Laravel 13** : framework backend en architecture MVC, fournissant les routes, la validation, la gestion des erreurs (dont la page 404) et le rendu des gabarits Blade.
-- **Architecture 3-tiers / MVC** : séparation entre la présentation, la logique métier et l’accès aux données, avec un **contrôleur mince** qui délègue le traitement à une **classe Service**.
-
-### Technologies frontend
-
-- **Gabarits Blade** : moteur de rendu natif de Laravel, utilisé pour structurer l’interface en composants réutilisables et responsives.
-- **HTML5 et CSS3/Tailwind** : mise en page moderne, responsive et adaptée aux différents écrans.
-- **JavaScript** : interactions légères côté navigateur (navigation, menus, confirmations).
-
-### Base de données
-
-- **MySQL** : système de gestion de base de données relationnelle fiable, utilisé pour stocker les articles, les catégories et les comptes des lauréats.
-
-### Outils et utilitaires externes
-
-- **Mermaid** : génération des diagrammes de contexte, de cas d’utilisation et de classes à partir d’une syntaxe textuelle.
-- **Git et GitHub CLI (`gh`)** : gestion des versions, branches dédiées par sprint et publication du dépôt.
-- **Agent IA (Antigravity / Copilot)** : skills natifs et règles Always-On pour assister la rédaction et le développement.
-- **Markdown et Marp** : rédaction de la documentation et des diaporamas de restitution.
-- **Node.js** : compilation automatique du rapport modulaire (`concat-chapitres.js`).
-
-## Architecture du système
-
-### Architecture MVC
-
-Le modèle MVC répartit l'application en trois rôles :
-
-- **Modèle** : représente les données et les règles qui leur sont liées (articles, catégories, comptes des lauréats).
-- **Vue** : affiche les informations et reçoit les actions de l'utilisateur, au moyen des gabarits Blade.
-- **Contrôleur** : reçoit une action, sollicite la logique métier et transmet le résultat à la vue.
+# Diagramme de cas d'utilisation
 
 ```mermaid
 flowchart LR
-    U[Utilisateur] -->|action| V[Vue Blade]
-    V -->|requête HTTP| C[Contrôleur]
-    C -->|appel| S[Classe Service]
-    S -->|lecture ou modification| M[Modèle Eloquent]
-    M -->|données| S
-    S -->|résultat| C
-    C -->|données à afficher| V
-    V -->|affichage HTML| U
+    Laureat[Lauréat]
+    Apprenant[Apprenant]
+    Formateur[Formateur]
+    Recruteur[Recruteur]
+    Admin[Administrateur]
+
+    UC1[Consulter les articles]
+    UC2[Consulter le profil d'un lauréat]
+    UC3[Rédiger et publier un article]
+    UC4[Suivre les ressources pédagogiques]
+    UC5[Évaluer les parcours professionnels]
+    UC6[Gérer les utilisateurs]
+    UC7[Gérer les articles]
+    UC8[Gérer les catégories]
+
+    Apprenant --> UC1
+    Apprenant --> UC2
+    Laureat --> UC1
+    Laureat --> UC2
+    Laureat --> UC3
+    Formateur --> UC1
+    Formateur --> UC2
+    Formateur --> UC4
+    Recruteur --> UC1
+    Recruteur --> UC2
+    Recruteur --> UC5
+    Admin --> UC6
+    Admin --> UC7
+    Admin --> UC8
 ```
 
-_Figure 1 — Échange MVC : le contrôleur coordonne la vue, le service et le modèle lors d’une requête._
+# Conception
 
-Dans le projet, MVC est fourni par Laravel : les routes associent une URL à un contrôleur. Le contrôleur reste **mince** : il valide l’entrée, appelle une classe Service qui porte le traitement métier, puis retourne une vue Blade ou une réponse d’erreur. Les modèles Eloquent représentent les tables MySQL et les vues Blade produisent le HTML envoyé au navigateur.
+# Diagramme de classes
 
-### Architecture 3-tiers
+# Maquettes
 
-Cette architecture sépare l’application en couches qui communiquent de proche en proche :
+# Réalisation
 
-- **Présentation** : gabarits Blade responsives (HTML5, CSS3/Tailwind, JavaScript) ; envoie les requêtes et affiche les réponses.
-- **Logique métier** : contrôleurs minces et classes Service qui appliquent les règles du projet.
-- **Accès aux données** : modèles Eloquent qui lisent et écrivent dans la base MySQL.
+# Interfaces
 
-```mermaid
-flowchart TB
-    U[Utilisateur] --> P[Présentation<br/>Blade, HTML5, CSS3/Tailwind, JavaScript]
-    P -->|requête HTTP| C[Contrôleur mince]
-    C --> S[Logique métier<br/>Classe Service]
-    S --> M[Accès aux données<br/>Modèles Eloquent]
-    M <--> D[(Base MySQL)]
-    M -->|résultat| S
-    S -->|résultat| C
-    C -->|vue Blade| P
-    P -->|affichage| U
-```
-
-_Figure 2 — Les trois tiers séparent l’interface, le traitement des opérations et le stockage._
-
-### Architecture globale
-
-Le Blog des Lauréats permet à un lauréat de Solicode Tanger de rédiger, publier et administrer ses articles, et aux apprenants de consulter ces retours d’expérience. L’application est déployée en ligne et repose sur Laravel, Blade et MySQL.
-
-```mermaid
-flowchart LR
-    U[Utilisateur<br/>lauréat ou apprenant] <-->|interface| UI[Navigateur<br/>gabarits Blade]
-    UI -->|requête HTTP| R[Routes Laravel<br/>routes/web.php]
-    R --> C[Contrôleur mince<br/>ArticleController]
-    C --> S[Classe Service<br/>ArticleService]
-    S --> M[Modèle Eloquent<br/>Article, Catégorie, Lauréat]
-    M <--> D[(Base MySQL)]
-    S -->|résultat ou erreur 404| C
-    C -->|vue Blade| UI
-```
-
-_Figure 3 — Architecture globale du Blog des Lauréats._
-
-Le parcours d’une requête est le suivant :
-
-1. Le navigateur demande l’URL d’un article (`/articles/{slug}`).
-2. La route Laravel transmet la requête à `ArticleController`, qui reste mince et délègue le travail à `ArticleService`.
-3. Le service lit l’article via le modèle Eloquent, puis déclenche une erreur 404 si l’article n’existe pas ou n’est pas publié.
-4. Le contrôleur transmet les données à la vue Blade, qui renvoie la page HTML consultable.
-
----
-
-17 : Interfaces
-
----
-
-18 : Conclusion
-
----
+# Conclusion
 

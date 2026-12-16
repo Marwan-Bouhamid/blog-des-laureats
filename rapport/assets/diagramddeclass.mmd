@@ -1,47 +1,54 @@
 flowchart LR
-    %% Acteurs du Blog des Lauréats
-    Apprenant["👤<br/><b>Apprenant</b>"]
-    Laureat["👤<br/><b>Lauréat</b>"]
+    %% Acteurs représentés avec des pictogrammes compatibles
     Admin["👤<br/><b>Administrateur</b>"]
+    Tutor["👨‍🏫<br/><b>Tuteur</b>"]
 
     %% Système
-    subgraph System ["Blog des Lauréats"]
+    subgraph System ["Plateforme E-Learning"]
         direction TB
 
-        subgraph Consultation ["Consultation des articles"]
-            UC_Liste(["Consulter la liste des articles"])
-            UC_Detail(["Lire le détail d'un article"])
+        %% Gestion des Matières
+        subgraph Subjects ["Gestion des Matières (School Subjects)"]
+            UC_Sub_Manage(["Gérer les matières<br/>(Ajouter, Modifier, Supprimer)"])
+            UC_Sub_List(["Consulter la liste des matières"])
         end
 
-        subgraph Redaction ["Rédaction des articles"]
-            UC_Rediger(["Rédiger un article"])
-            UC_Publier(["Publier ou dépublier un article"])
-            UC_Modifier(["Modifier un article"])
-            UC_Supprimer(["Supprimer un article"])
+        %% Gestion des Tuteurs
+        subgraph Tutors ["Gestion des Tuteurs (Tutors)"]
+            UC_Tut_Manage(["Gérer les tuteurs<br/>(Ajouter, Modifier, Supprimer)"])
+            UC_Tut_List(["Consulter la liste des tuteurs"])
         end
 
-        subgraph Administration ["Administration"]
-            UC_Categories(["Gérer les catégories"])
-            UC_Moderer(["Modérer les articles"])
+        %% Gestion des Cours
+        subgraph Courses ["Gestion des Cours (Courses)"]
+            UC_Crs_List(["Consulter le catalogue des cours"])
+            UC_Crs_Create(["Créer un nouveau cours"])
+            UC_Crs_Edit(["Modifier un cours existant"])
+            UC_Crs_Status(["Changer le statut<br/>(Brouillon / Publié)"])
+            UC_Crs_Delete(["Supprimer un cours"])
+
+            UC_Assign_Sub(["Associer une matière"])
+            UC_Assign_Tut(["Assigner un tuteur"])
         end
     end
 
-    %% Connexions Apprenant
-    Apprenant --- UC_Liste
-    Apprenant --- UC_Detail
-
-    %% Connexions Lauréat
-    Laureat --- UC_Liste
-    Laureat --- UC_Detail
-    Laureat --- UC_Rediger
-    Laureat --- UC_Publier
-    Laureat --- UC_Modifier
-    Laureat --- UC_Supprimer
-
     %% Connexions Administrateur
-    Admin --- UC_Categories
-    Admin --- UC_Moderer
+    Admin --- UC_Sub_Manage
+    Admin --- UC_Sub_List
+    Admin --- UC_Tut_Manage
+    Admin --- UC_Tut_List
+    Admin --- UC_Crs_Create
+    Admin --- UC_Crs_Edit
+    Admin --- UC_Crs_Status
+    Admin --- UC_Crs_Delete
+    Admin --- UC_Crs_List
+
+    %% Connexions Tuteur
+    Tutor --- UC_Crs_List
+    Tutor --- UC_Crs_Create
+    Tutor --- UC_Crs_Edit
+    Tutor --- UC_Crs_Status
 
     %% Relations d'inclusion (include)
-    UC_Detail -.->|«include»| UC_Liste
-    UC_Publier -.->|«include»| UC_Rediger
+    UC_Crs_Create -.->|«include»| UC_Assign_Sub
+    UC_Crs_Create -.->|«include»| UC_Assign_Tut

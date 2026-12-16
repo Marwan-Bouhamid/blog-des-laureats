@@ -1,25 +1,23 @@
-# Méthode SCRUM
+# Méthode de travail
 
 ## La méthode SCRUM
 
-La méthodologie Scrum est une méthodologie agile qui permet de gérer un projet de manière flexible et collaborative, en favorisant la livraison progressive de fonctionnalités. Elle repose sur l’itération, la priorisation des tâches et la communication régulière entre les membres de l’équipe. Dans le cadre du projet Blog des Lauréats, nous avons organisé le travail selon les principes de Scrum, ce qui nous a permis de mieux planifier, suivre et livrer les différentes fonctionnalités de manière efficace.
+La méthodologie Scrum permet de gérer le développement du Blog des Lauréats de manière flexible et progressive. Le projet est découpé en sprints, puis les fonctionnalités sont priorisées, réalisées, vérifiées et intégrées selon les résultats obtenus.
 
 ![Méthodologie Scrum](../assets/scrum.png)
 
-*Figure : La méthode SCRUM*
+*Figure 3 : La méthode SCRUM*
 
 **Principe Scrum :**
 
-- **Transparence** : visibilité complète sur les tâches, les objectifs et l’avancement du projet pour toute l’équipe.
-- **Inspection** : évaluation régulière à la fin de chaque sprint afin d’identifier les erreurs, les blocages et les axes d’amélioration.
+- **Transparence** : visibilité complète sur les tâches, les objectifs et l'avancement du projet pour toute l'équipe.
+- **Inspection** : évaluation régulière à la fin de chaque sprint afin d'identifier les erreurs, les blocages et les axes d'amélioration.
 - **Adaptation** : ajustement du plan de travail en fonction des retours et des résultats obtenus lors des sprints.
 
 **Organisation du projet en sprints :**
 
-### Sprint 1 : Initialisation, cadrage et première fonctionnalité Laravel
+### Sprint 1 : initialisation et première fonctionnalité
 
-- **Statut** : actif.
-- **Objectif** : initialiser le dépôt distant avec GitHub CLI, outiller l’environnement avec un Agent IA et un catalogue de missions, cadrer le projet sous gouvernance Scrum, modéliser le contexte et les cas d’utilisation avec Mermaid, structurer le Product Backlog dans `issues/`, puis développer sous Laravel la page de consultation détaillée d’un article.
-- **Travaux réalisés** : mise en place du dépôt et des dossiers du projet, formalisation du flux de travail, planification du sprint, modélisation fonctionnelle et première implémentation de la consultation d’un article avec un gabarit Blade responsive et la gestion de l’erreur 404.
+Le Sprint 1 comprend l'initialisation du dépôt, la configuration de l'environnement, le cadrage du projet, la modélisation fonctionnelle, la gestion du backlog et l'implémentation de la consultation détaillée d'un article.
 
-Les sprints suivants seront ajoutés au fil des sessions de planification, conformément au suivi tenu dans le dossier `sprints/`.
+L'architecture retenue pour cette première fonctionnalité sépare un contrôleur Laravel mince d'une classe Service contenant la logique de récupération de l'article. Une vue Blade présente les informations et une réponse HTTP adaptée est affichée lorsque l'article n'existe pas.
